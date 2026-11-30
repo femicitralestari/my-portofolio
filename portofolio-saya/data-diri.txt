@@ -1,0 +1,11 @@
+Nama Lengkap & Panggilan: Femi Citra Lestari (Femi)
+Headline		: Mahasiswa Informatika
+Bio Singkat		: Saya adalah mahasiswa Informatika yang memiliki ketertarikan besar pada dunia teknologi dan pengembangan perangkat lunak. Saat ini, saya berfokus untuk mengembangkan kemampuan di bidang Full-Stack Development, khususnya dalam membangun aplikasi web dari sisi Front-End hingga Back-End. Saya memiliki semangat belajar yang tinggi, senang mengeksplorasi teknologi baru, dan terus berusaha meningkatkan keterampilan untuk menjadi Full-Stack Developer yang kompeten dan professional
+Daftar Prestasi/Proyek	: 
+Keahlian		: Problem solving, Komunikasi efektif, Kerja sama tim
+Kontak & Media Sosial	: Email		= femicitralestari.13@gmail.com
+			  Linkedin 	= https://www.linkedin.com/in/femi-citra-lestari-b59b3b3a7?utm_source=share_via&utm_content=profile&utm_medium=member_android
+			  Instagram	= @pem.itra
+			  Whatsapp	= 085221741289
+Gaya Visual		: Modern gelap
+
